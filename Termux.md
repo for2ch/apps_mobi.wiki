@@ -92,17 +92,9 @@ pip install mps-youtube
 
 Более удобная командная строка для питона.
 
-### sudo
+### tsu
 
 Позволяет запускать команды от рута, требует рут на телефоне.
-
-Установка.
-
-```
-wget https://github.com/st42/termux-sudo/raw/master/sudo
-cat sudo > /data/data/com.termux/files/usr/bin/sudo
-chmod 700 /data/data/com.termux/files/usr/bin/sudo
-```
 
 ### htop
 
