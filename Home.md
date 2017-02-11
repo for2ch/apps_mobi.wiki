@@ -1,5 +1,7 @@
 #### Годные приложения по мнению /mobi/
 
+[пад для редактирования, если не получается править здесь](https://piratenpad.de/p/apps_mobi)
+
 ![текущее состояние пикчи](https://raw.githubusercontent.com/for2ch/apps_mobi/master/why.png)
 
 ## Web browsing
